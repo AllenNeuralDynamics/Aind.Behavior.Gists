@@ -1,0 +1,16 @@
+[project]
+name = "ficus-rig-config-migration"
+version = "0.1.0"
+description = "One-off migration of AindBehavior.db rig configs (VR foraging, FIP, olfactometer) into ficus defaults + hostname overrides"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aind-behavior-vr-foraging==1.4.0",
+    "aind-physiology-fip==0.5.4",
+    "aind-behavior-device-olfactometer @ git+https://github.com/AllenNeuralDynamics/Aind.Behavior.Device.Olfactometer@v0.3.0",
+    "pyyaml",
+    "httpx",
+]
+
+[tool.ruff]
+line-length = 120

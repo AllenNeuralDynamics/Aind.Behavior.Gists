@@ -1,0 +1,7 @@
+snapshot/
+out/
+.venv/
+snapshot_mtimes.csv
+live-backup/
+__pycache__/
+*.log
